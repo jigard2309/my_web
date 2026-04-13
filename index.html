@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Lecture Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Login Screen -->
+    <div id="loginScreen" class="lock-screen">
+        <div class="lock-card">
+            <div class="lock-icon" style="font-size: 4.5rem; animation: pulse 2s infinite ease-in-out;">🎓</div>
+            <h2>Welcome Jigar</h2>
+            <p>Please log in to view your tracker</p>
+            <div class="password-wrapper">
+                <input type="password" id="loginPasswordInput" placeholder="Enter Login Password">
+                <button id="loginBtn">→</button>
+            </div>
+            <p id="loginError" class="lock-error">Incorrect password</p>
+        </div>
+    </div>
+
+    <!-- Lock Screen Modal -->
+    <div id="lockScreen" class="lock-screen" style="display: none;">
+        <div class="lock-card">
+            <div class="lock-icon">🔒</div>
+            <h2>Unlock Edit Mode</h2>
+            <p>Please enter the admin password to edit</p>
+            <div class="password-wrapper">
+                <input type="password" id="passwordInput" placeholder="Password">
+                <button id="unlockBtn">→</button>
+                <button id="cancelUnlockBtn" class="cancel-btn">×</button>
+            </div>
+            <p id="lockError" class="lock-error">Incorrect password</p>
+        </div>
+    </div>
+
+    <div class="container" id="mainContainer">
+        <header>
+            <h1>My Class Tracker</h1>
+            <div class="header-actions">
+                <div class="date-picker-wrapper">
+                    <label for="datePicker">Date:</label>
+                    <input type="date" id="datePicker">
+                </div>
+                <button id="editModeBtn" class="edit-mode-btn" title="Unlock to edit">🔒 View Only</button>
+            </div>
+            <div class="save-indicator" id="saveIndicator">✨ All changes saved</div>
+        </header>
+
+        <main class="lectures-grid">
+            <!-- Lecture 1 -->
+            <div class="lecture-card">
+                <h2>Lecture 1</h2>
+                <textarea id="lect1" placeholder="What was taught today..."></textarea>
+                <div class="file-upload">
+                    <label class="upload-btn">
+                        <span>📎 Attach PDF / Photo</span>
+                        <input type="file" id="file_lect1" multiple accept="image/*,.pdf">
+                    </label>
+                </div>
+                <div class="attachments-list" id="attachments_lect1"></div>
+            </div>
+            <!-- Lecture 2 -->
+            <div class="lecture-card">
+                <h2>Lecture 2</h2>
+                <textarea id="lect2" placeholder="What was taught today..."></textarea>
+                <div class="file-upload">
+                    <label class="upload-btn">
+                        <span>📎 Attach PDF / Photo</span>
+                        <input type="file" id="file_lect2" multiple accept="image/*,.pdf">
+                    </label>
+                </div>
+                <div class="attachments-list" id="attachments_lect2"></div>
+            </div>
+            <!-- Lecture 3 -->
+            <div class="lecture-card">
+                <h2>Lecture 3</h2>
+                <textarea id="lect3" placeholder="What was taught today..."></textarea>
+                <div class="file-upload">
+                    <label class="upload-btn">
+                        <span>📎 Attach PDF / Photo</span>
+                        <input type="file" id="file_lect3" multiple accept="image/*,.pdf">
+                    </label>
+                </div>
+                <div class="attachments-list" id="attachments_lect3"></div>
+            </div>
+            <!-- Lecture 4 -->
+            <div class="lecture-card">
+                <h2>Lecture 4</h2>
+                <textarea id="lect4" placeholder="What was taught today..."></textarea>
+                <div class="file-upload">
+                    <label class="upload-btn">
+                        <span>📎 Attach PDF / Photo</span>
+                        <input type="file" id="file_lect4" multiple accept="image/*,.pdf">
+                    </label>
+                </div>
+                <div class="attachments-list" id="attachments_lect4"></div>
+            </div>
+            <!-- Lecture 5 -->
+            <div class="lecture-card">
+                <h2>Lecture 5</h2>
+                <textarea id="lect5" placeholder="What was taught today..."></textarea>
+                <div class="file-upload">
+                    <label class="upload-btn">
+                        <span>📎 Attach PDF / Photo</span>
+                        <input type="file" id="file_lect5" multiple accept="image/*,.pdf">
+                    </label>
+                </div>
+                <div class="attachments-list" id="attachments_lect5"></div>
+            </div>
+            <!-- Lecture 6 -->
+            <div class="lecture-card">
+                <h2>Lecture 6</h2>
+                <textarea id="lect6" placeholder="What was taught today..."></textarea>
+                <div class="file-upload">
+                    <label class="upload-btn">
+                        <span>📎 Attach PDF / Photo</span>
+                        <input type="file" id="file_lect6" multiple accept="image/*,.pdf">
+                    </label>
+                </div>
+                <div class="attachments-list" id="attachments_lect6"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
